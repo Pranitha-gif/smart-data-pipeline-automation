@@ -1,0 +1,25 @@
+# Smart Data Pipeline Automation - configuration
+pipeline:
+  name: smart-data-pipeline
+  input_dir: data/input
+  archive_dir: data/output/archive
+  rejected_dir: data/output/rejected
+  database: data/output/warehouse.db
+  table: sales_clean
+  file_pattern: "*.csv"
+
+retry:
+  max_attempts: 3
+  backoff_seconds: 2
+
+schedule:
+  enabled: false        # set true to run continuously
+  interval_seconds: 60
+
+schema:
+  required_columns: [order_id, customer, amount, order_date]
+  types:
+    order_id: int
+    customer: str
+    amount: float
+    order_date: date    # YYYY-MM-DD

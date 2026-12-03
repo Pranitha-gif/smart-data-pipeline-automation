@@ -1,0 +1,7 @@
+order_id,customer,amount,order_date
+1001,alice smith,250.5,2026-11-01
+1002,bob jones,99.999,2026-11-02
+1003,carol white,abc,2026-11-03
+1004,,120.0,2026-11-04
+1005,dave brown,75.25,2026-13-45
+1006,eve black,310.0,2026-12-01
